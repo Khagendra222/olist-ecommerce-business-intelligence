@@ -1,0 +1,6 @@
+metric,value
+Total Orders,99441.0
+Cancelled Orders,625.0
+Cancellation Rate (%),0.63
+Average Delivery Delay (days),-11.18
+Late Delivery Rate (%),8.11

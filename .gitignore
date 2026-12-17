@@ -1,0 +1,24 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Raw dataset
+data/raw/
+
+# Operating system files
+.DS_Store
+Thumbs.db
