@@ -77,6 +77,16 @@ I connected Power BI to PostgreSQL and built a two-page dashboard.
 - Customer segmentation
 - Revenue contribution by customer segment
 
+## Dashboard Screenshots
+
+### Executive Overview
+
+![Executive Overview](dashboards/screenshots/executive_overview.png)
+
+### Customer Analysis
+
+![Customer Analysis](dashboards/screenshots/customer_analysis.png)
+
 ## Key Results
 
 | Metric | Result |
@@ -103,48 +113,4 @@ I connected Power BI to PostgreSQL and built a two-page dashboard.
 - Only around 3% of delivered customers made repeat purchases.
 - Repeat customers contributed approximately 5.51% of customer revenue.
 
-The customer analysis suggests that repeat purchasing and customer retention deserve further attention.
-
-## Project Structure
-
-```text
-olist-ecommerce-business-intelligence/
-│
-├── notebooks/
-├── src/
-├── sql/
-├── data/
-├── dashboards/
-├── reports/
-├── docs/
-├── .gitignore
-└── README.md
-```
-
-## Running the Project
-
-1. Clone this repository.
-2. Install the required Python packages.
-3. Download the original Olist dataset from Kaggle.
-4. Prepare the PostgreSQL database.
-5. Run the Python notebooks for data preparation and exploration.
-6. Execute the SQL scripts to create the analytical views.
-7. Open the Power BI file in Power BI Desktop and configure the database connection.
-
-## Dataset
-
-Brazilian E-Commerce Public Dataset by Olist:
-
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
-
-The raw dataset files are not included in this repository.
-
-## Skills Practiced
-
-Python, Pandas, NumPy, Exploratory Data Analysis, PostgreSQL, SQL, Data Modeling, DAX, Power BI, Data Visualization, and Business Intelligence.
-
----
-
-**Project Type:** End-to-End Data Analytics & Business Intelligence
-
-**Tools:** Python | PostgreSQL | SQL | Power BI
+The customer analysis suggests that repeat purchasing and customer
